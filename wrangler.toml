@@ -9,7 +9,7 @@ USERNAME = "Yredxin"
 
 [[kv_namespaces]]
 binding = "UGLINK_CACHE"
-id = "fb5faf2854cc491e890d0c7c9c130aa9"  # Replace with your actual KV namespace ID from Cloudflare dashboard
+id = "41f7d6b1c8654a4a831efadd9c677e21"  # Replace with your actual KV namespace ID from Cloudflare dashboard
 
 [observability.logs]
 enabled = true
